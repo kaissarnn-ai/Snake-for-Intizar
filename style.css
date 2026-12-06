@@ -1,0 +1,16 @@
+body {
+ background: black;
+ color: white;
+ font-family: Arial;
+ text-align: center;
+}
+h1 {
+ color:white;
+}
+canvas {
+ background: #14181e;
+ border: 2px solid #252c35;
+ border-radius: 12px;
+ width: min(90vw, 400px);
+ height: auto;
+}
